@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DUILDING</title>
+
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box}
+body{background:#000;color:#fff;font-family:Arial;display:flex;justify-content:center;align-items:center;min-height:100vh;padding:20px}
+.box{background:#0a0a0a;border:1px solid #333;border-radius:30px;padding:40px;max-width:450px;width:100%;text-align:center}
+input{width:100%;padding:15px;margin:15px 0;background:#111;border:1px solid #444;border-radius:50px;color:#fff;font-size:16px}
+button{width:100%;padding:15px;background:#222;border:1px solid #555;border-radius:50px;color:#fff;font-size:16px;font-weight:bold;cursor:pointer;margin-top:10px}
+button:hover{background:#333}
+.msg{margin:20px 0 10px;color:#aaa;font-size:14px}
+a{color:#fff;background:#1a1a1a;padding:10px 25px;border-radius:50px;text-decoration:none;display:inline-block;margin-top:15px;font-size:14px}
+h1{font-size:30px;margin-bottom:10px}
+  </style>
+
+  
+</head>
+<body>
+  <div class="box">
+<h1>DUILDING<br>ENTERTAINMENT</h1>
+<input type="text" id="code" placeholder="Enter Discord Code">
+<button onclick="verify()">UNLOCK PORTAL</button>
+<div class="msg" id="message">⚡ Enter your code</div>
+<a href="https://discord.gg/bDjDqrp6Pj" target="_blank">✦ JOIN DISCORD ✦</a>
+</div>
+
+  <script>
+    function verify(){
+var c = document.getElementById("code").value.trim().toLowerCase();
+var m = document.getElementById("message");
+if(c === "duilding" || c === "dd"){
+m.innerHTML = "✅ MEMBER ACCESS GRANTED<br>⚠️ STILL IN HEAVY DEVELOPMENT ⚠️";
+m.style.color = "#aaffaa";
+} else if(c === "duilding mod" || c === "ddm"){
+m.innerHTML = "✅ MODERATOR ACCESS GRANTED<br>⚠️ STILL IN HEAVY DEVELOPMENT ⚠️";
+m.style.color = "#aaffaa";
+} else if(c === "duilding admin" || c === "dda"){
+m.innerHTML = "✅ ADMIN ACCESS GRANTED<br>⚠️ STILL IN HEAVY DEVELOPMENT ⚠️";
+m.style.color = "#aaffaa";
+} else if(c === ""){
+m.innerHTML = "❌ Enter a code";
+m.style.color = "#ffaaaa";
+} else {
+m.innerHTML = "❌ INVALID CODE<br>Use: Duilding, dd, Duilding mod, ddm, Duilding admin, dda";
+m.style.color = "#ffaaaa";
+}
+}
+  </script>
+</body>
+</html>
